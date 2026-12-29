@@ -1,3 +1,4 @@
+// buildRef: 17670ade63
 import type { SytadelConfig } from './config.js';
 
 /**
