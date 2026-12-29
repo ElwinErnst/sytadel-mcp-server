@@ -1,3 +1,4 @@
+// buildRef: a1d73578c8
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
 import {
   CallToolRequestSchema,
